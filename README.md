@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I'm Maruli Sihotang 👋
 
-<!--
-**marulisihotang/marulisihotang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Solution Architect | Presales Engineer | Datacom Enthusiast
 
-Here are some ideas to get you started:
+Experienced Solution Architect with 5+ years of experience in Enterprise Networking, IoT Connectivity, Network Security, and Digital Transformation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Expertise
+- Enterprise Networking
+- Datacom Solutions
+- IoT Connectivity
+- SD-WAN
+- Network Security
+- Solution Architecture
+- Technical Proposal
+- BGP, OSPF, MPLS
+- Fortinet
+- Teltonika
+- Huawei
+- Ruijie
+- Ubiquiti
+
+### 🛠 Tech Stack
+
+Networking
+- Cisco
+- Huawei
+- MikroTik
+- Teltonika
+- Fortinet
+- Ruijie
+
+Programming
+- Python
+- Bash
+- YAML
+- JSON
+
+Monitoring
+- Zabbix
+- Grafana
+- Prometheus
+- OPManager
+
+Cloud
+- Azure
+- AWS (Basic)
+
+---
+
+## Featured Projects
+
+📡 Enterprise IoT Connectivity
+
+🌐 SD-WAN Solution Design
+
+🔒 Network Security Architecture
+
+📈 Network Monitoring Dashboard
+
+---
+
+## Certifications
+
+- CCNA
+- NSE
+- HCIA Datacom
+- (Add your certifications)
+
+---
+
+## Connect with me
+
+LinkedIn: https://linkedin.com/in/yourprofile
+
+Email: your@email.com
