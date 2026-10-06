@@ -4,7 +4,7 @@
 
 Presales and Solution Architecture professional with **5+ years of experience** in enterprise networking, connectivity, network security, and IoT solutions. I work at the intersection of **customer requirements, business needs, and technical architecture** — turning complex requirements into practical and scalable solutions.
 
-Currently working as a **Telco Solution Assurance Gate Coordinator (Senior Presales Engineer)**, supporting enterprise customers across banking, data centers, government, transportation, mining, oil & gas, manufacturing, and retail industries. :contentReference[oaicite:0]{index=0}
+Currently working as a **Telco Solution Assurance Gate Coordinator (Senior Presales Engineer)**, supporting enterprise customers across banking, data centers, government, transportation, mining, oil & gas, manufacturing, and retail industries.
 
 ---
 
